@@ -1,0 +1,1 @@
+go mod init github.com/DDcore-light/leetcode-go
